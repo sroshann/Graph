@@ -1,0 +1,41 @@
+{
+  "name": "roshan-create-graph",
+  "version": "1.0.1",
+  "description": "Create a graph datastructure with type number and string",
+  "homepage": "https://github.com/sroshann/Graph#readme",
+  "bugs": {
+    "url": "https://github.com/sroshann/Graph/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sroshann/Graph.git"
+  },
+  "license": "ISC",
+  "author": "Shamil Roshan N",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --clean && tsc --emitDeclarationOnly --outDir dist",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@typescript/typescript6": "^6.0.2",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
