@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+npm-debug.log*
+
+# Environment files
+.env
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Packed package tarballs (from npm pack)
+*.tgz
