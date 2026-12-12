@@ -1,9 +1,9 @@
 export type Vertex = string | number
-export class Graph<T extends Vertex = Vertex> {
+export class Graph<T extends Vertex = Vertex> extends Map<T, Map<T, number>> {
 
     // This graph supports both direcional and bidirectional edges
     readonly graph = new Map<T, Set<T>>()
-    constructor() { }
+    constructor() { super() }
 
     // Adding to graph
     addToGraph = (vertex: T, edge?: T, biDirectional: boolean = false): this => {
