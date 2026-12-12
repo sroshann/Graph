@@ -2,7 +2,7 @@ export type Vertex = string | number
 export class Graph<T extends Vertex = Vertex> {
 
     // This graph supports both direcional and bidirectional edges
-    private readonly graph = new Map<T, Set<T>>()
+    readonly graph = new Map<T, Set<T>>()
     constructor() { }
 
     // Adding to graph
